@@ -1,0 +1,28 @@
+{
+  "Name": "Low amplitude depths and high frequencies SSVEp stimuli for reactive BCI",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-SA-4.0",
+  "Authors": [
+    "Simon LADOUCE",
+    "Ludovic DARMET",
+    "Giuseppe Ferraro",
+    "Juan J.T. TRESOLS",
+    "Sébastien VELUT",
+    "Frédéric DEHAIS"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.5907009",
+      "URL": "https://zenodo.org/records/5907009"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/5907009"
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the ethics committee of the University of Toulouse (CER approval number&nbsp; 2020-334) and was carried in accordance with the declaration of Helsinki."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

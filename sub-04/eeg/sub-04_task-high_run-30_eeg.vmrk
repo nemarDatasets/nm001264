@@ -1,0 +1,73 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+; Exported using pybv 0.8.1
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-04_task-high_run-30_eeg.eeg
+
+[Marker Infos]
+; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
+;             <Size in data points>, <Channel number (0 = marker is related to all channels)>
+;             <Date (YYYYMMDDhhmmssuuuuuu)>
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in type or description text are coded as "\1".
+Mk1=Comment,32.000000,6139,1,0
+Mk2=Comment,38.000000,7989,1,0
+Mk3=Comment,36.000000,9839,1,0
+Mk4=Comment,34.000000,11689,1,0
+Mk5=Comment,34.000000,13895,1,0
+Mk6=Comment,38.000000,15745,1,0
+Mk7=Comment,32.000000,17595,1,0
+Mk8=Comment,36.000000,19445,1,0
+Mk9=Comment,38.000000,21615,1,0
+Mk10=Comment,34.000000,23464,1,0
+Mk11=Comment,36.000000,25315,1,0
+Mk12=Comment,32.000000,27164,1,0
+Mk13=Comment,32.000000,29299,1,0
+Mk14=Comment,34.000000,31149,1,0
+Mk15=Comment,38.000000,32999,1,0
+Mk16=Comment,36.000000,34849,1,0
+Mk17=Comment,32.000000,38659,1,0
+Mk18=Comment,36.000000,40508,1,0
+Mk19=Comment,34.000000,42359,1,0
+Mk20=Comment,38.000000,44209,1,0
+Mk21=Comment,36.000000,47476,1,0
+Mk22=Comment,32.000000,49326,1,0
+Mk23=Comment,34.000000,51175,1,0
+Mk24=Comment,38.000000,53026,1,0
+Mk25=Comment,36.000000,55351,1,0
+Mk26=Comment,34.000000,57201,1,0
+Mk27=Comment,32.000000,59051,1,0
+Mk28=Comment,38.000000,60901,1,0
+Mk29=Comment,32.000000,63067,1,0
+Mk30=Comment,36.000000,64917,1,0
+Mk31=Comment,38.000000,66767,1,0
+Mk32=Comment,34.000000,68617,1,0
+Mk33=Comment,36.000000,71291,1,0
+Mk34=Comment,32.000000,73141,1,0
+Mk35=Comment,34.000000,74991,1,0
+Mk36=Comment,38.000000,76841,1,0
+Mk37=Comment,36.000000,81675,1,0
+Mk38=Comment,38.000000,83525,1,0
+Mk39=Comment,34.000000,85375,1,0
+Mk40=Comment,32.000000,87225,1,0
+Mk41=Comment,38.000000,89319,1,0
+Mk42=Comment,34.000000,91169,1,0
+Mk43=Comment,36.000000,93019,1,0
+Mk44=Comment,32.000000,94869,1,0
+Mk45=Comment,38.000000,96967,1,0
+Mk46=Comment,32.000000,98817,1,0
+Mk47=Comment,34.000000,100667,1,0
+Mk48=Comment,36.000000,102517,1,0
+Mk49=Comment,34.000000,105983,1,0
+Mk50=Comment,32.000000,107833,1,0
+Mk51=Comment,38.000000,109683,1,0
+Mk52=Comment,36.000000,111533,1,0
+Mk53=Comment,32.000000,113695,1,0
+Mk54=Comment,36.000000,115545,1,0
+Mk55=Comment,38.000000,117395,1,0
+Mk56=Comment,34.000000,119245,1,0
+Mk57=Comment,36.000000,123167,1,0
+Mk58=Comment,38.000000,125017,1,0
+Mk59=Comment,34.000000,126867,1,0
+Mk60=Comment,32.000000,128717,1,0
