@@ -1,13 +1,33 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "authors": [
-    "Simon LADOUCE",
-    "Ludovic DARMET",
-    "Giuseppe Ferraro",
-    "Juan J.T. TRESOLS",
-    "Sébastien VELUT",
-    "Frédéric DEHAIS"
+  "title": "Low amplitude depths and high frequencies SSVEp stimuli for reactive BCI",
+  "description": "EEG dataset from two studies designed to create more comfortable steady-state visual evoked potential (SSVEP) stimuli for reactive brain-computer interfaces. The studies explore reduced amplitude depth and high-frequency stimulation. Recordings come from 12 participants performing high- and low-condition tasks, acquired with a 32-channel Brain Products LiveAmp system at 500 Hz.",
+  "methods_description": "EEG was recorded from 32 electrodes placed in an elastic cap according to the 10-20 system and connected to a LiveAmp amplifier (Brain Products). The ground was at Fpz and the reference at FCz. Impedances were kept below 20 kOhm. The signal was sampled at 500 Hz with a 0.1-250 Hz digital band-pass filter, and an event trigger was generated at the onset of each stimulus presentation.",
+  "license": "CC-BY-NC-SA-4.0",
+  "dataset_type": "raw",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "SSVEP"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "reactive BCI"
+    },
+    {
+      "term": "visual stimulation"
+    },
+    {
+      "term": "amplitude depth"
+    }
   ],
   "related_identifiers": [
     {
@@ -26,14 +46,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Low amplitude depths and high frequencies SSVEp stimuli for reactive BCI",
-  "license": "CC-BY-NC-SA-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "2.02 GB (150 files)"
   ],
@@ -47,38 +64,13 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "EEG dataset from 12 participants investigating steady-state visual evoked potential (SSVEP) stimuli designed for greater comfort in reactive brain-computer interfaces. Two studies examined reduced stimulus amplitude depth and the use of high-frequency stimulation. Recordings were made from 32 electrodes at 500 Hz, with 74 recordings across high and low conditions.",
-  "methods_description": "EEG was recorded from 32 electrodes placed in an elastic cap according to the 10-20 system, using a Brain Products LiveAmp amplifier. The ground was at Fpz and the reference at FCz. Impedances were kept below 20 kOhm. Signals were sampled at 500 Hz with a 0.1-250 Hz digital band-pass filter, and an event trigger was generated at the onset of each stimulus presentation.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "SSVEP"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "reactive BCI"
-    },
-    {
-      "term": "amplitude depth"
-    },
-    {
-      "term": "high-frequency visual stimulation"
-    },
-    {
-      "term": "Evoked Potentials, Visual",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
-    }
-  ],
-  "source_hash": "0985715622c22fe8d5b9c96b3f71cd688c0901d3a9feca761d30e08702c78e1b",
-  "name": "Low amplitude depths and high frequencies SSVEp stimuli for reactive BCI",
-  "source_url": "https://zenodo.org/records/5907009",
-  "source_doi": "10.5281/zenodo.5907009"
+  "authors": {
+    "Simon LADOUCE": {},
+    "Ludovic DARMET": {},
+    "Giuseppe Ferraro": {},
+    "Juan J.T. TRESOLS": {},
+    "Sébastien VELUT": {},
+    "Frédéric DEHAIS": {}
+  },
+  "source_hash": "cf026f3f8eae2537183c8e176783258aab6f3238495c8c9ad069761e3ef68eb0"
 }
