@@ -14,15 +14,17 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.5907009",
-      "URL": "https://zenodo.org/records/5907009"
+      "URL": "https://zenodo.org/records/5907009",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.5907009",
     "https://zenodo.org/records/5907009"
   ],
   "EthicsApprovals": [
-    "The study was approved by the ethics committee of the University of Toulouse (CER approval number&nbsp; 2020-334) and was carried in accordance with the declaration of Helsinki."
+    "The study was approved by the ethics committee of the University of Toulouse (CER approval number 2020-334) and was carried in accordance with the declaration of Helsinki."
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite Ladouce et al., Zenodo record https://doi.org/10.5281/zenodo.5907009 (CC-BY-NC-SA-4.0)."
 }

@@ -1,3 +1,6 @@
+1.0.2  2026-12-11
+  - Clean HTML &nbsp; entity in EthicsApprovals, pin SourceDatasets Version 1 (10.5281/zenodo.5907009), add root CC-BY-NC-SA-4.0 LICENSE and .gitattributes regular-Git rules, and sync NeuralReport metadata.
+
 1.0.1 2026-12-06
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
@@ -8,4 +11,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-06
-  - NEMAR BIDS conversion of Low amplitude depths and high frequencies SSVEp stimuli for reactive BCI (DOI 10.5281/zenodo.5907009): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of Low amplitude depths and high frequencies SSVEp stimuli for reactive BCI (DOI 10.5281/zenodo.5907009): recordings converted preserving recorded time-series data.

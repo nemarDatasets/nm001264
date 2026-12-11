@@ -1,14 +1,14 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "authors": {
-    "Simon LADOUCE": {},
-    "Ludovic DARMET": {},
-    "Giuseppe Ferraro": {},
-    "Juan J.T. TRESOLS": {},
-    "Sébastien VELUT": {},
-    "Frédéric DEHAIS": {}
-  },
+  "authors": [
+    "Simon LADOUCE",
+    "Ludovic DARMET",
+    "Giuseppe Ferraro",
+    "Juan J.T. TRESOLS",
+    "Sébastien VELUT",
+    "Frédéric DEHAIS"
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.5907009",
@@ -77,5 +77,8 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
     }
   ],
-  "source_hash": "0985715622c22fe8d5b9c96b3f71cd688c0901d3a9feca761d30e08702c78e1b"
+  "source_hash": "0985715622c22fe8d5b9c96b3f71cd688c0901d3a9feca761d30e08702c78e1b",
+  "name": "Low amplitude depths and high frequencies SSVEp stimuli for reactive BCI",
+  "source_url": "https://zenodo.org/records/5907009",
+  "source_doi": "10.5281/zenodo.5907009"
 }

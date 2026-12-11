@@ -31,7 +31,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal value
 ## Licence and ethics status (2026-12-06)
 
 - Licence recorded for this deposit: CC-BY-NC-SA-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The study was approved by the ethics committee of the University of Toulouse (CER approval number&nbsp; 2020-334) and was carried in accordance with the declaration of Helsinki.
+- Ethics approvals recorded in dataset_description.json: The study was approved by the ethics committee of the University of Toulouse (CER approval number  2020-334) and was carried in accordance with the declaration of Helsinki.
 
 ## At a glance
 

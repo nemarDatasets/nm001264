@@ -1,4 +1,4 @@
-# NeuralReport Quality Control & Feasibility Report
+# NeuralReport QC Summary: Low amplitude depths and high frequencies SSVEp stimuli for reactive BCI
 
 Automated signal quality and feasibility summary for `Low amplitude depths and high frequencies SSVEp stimuli for reactive BCI`.
 
