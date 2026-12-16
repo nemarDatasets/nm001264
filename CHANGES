@@ -1,3 +1,6 @@
+1.0.3 2026-12-16
+  - Regenerated real derivatives/neuralreport/ via neural_report_qc.
+
 1.0.2  2026-12-11
   - Clean HTML &nbsp; entity in EthicsApprovals, pin SourceDatasets Version 1 (10.5281/zenodo.5907009), add root CC-BY-NC-SA-4.0 LICENSE and .gitattributes regular-Git rules, and sync NeuralReport metadata.
 
