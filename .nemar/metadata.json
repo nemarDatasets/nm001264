@@ -2,10 +2,18 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Low amplitude depths and high frequencies SSVEp stimuli for reactive BCI",
-  "description": "EEG dataset from two studies designed to create more comfortable steady-state visual evoked potential (SSVEP) stimuli for reactive brain-computer interfaces. The studies explore reduced amplitude depth and high-frequency stimulation. Recordings come from 12 participants performing high- and low-condition tasks, acquired with a 32-channel Brain Products LiveAmp system at 500 Hz.",
-  "methods_description": "EEG was recorded from 32 electrodes placed in an elastic cap according to the 10-20 system and connected to a LiveAmp amplifier (Brain Products). The ground was at Fpz and the reference at FCz. Impedances were kept below 20 kOhm. The signal was sampled at 500 Hz with a 0.1-250 Hz digital band-pass filter, and an event trigger was generated at the onset of each stimulus presentation.",
+  "description": "This dataset contains EEG recordings from 12 participants exposed to steady-state visual evoked potential (SSVEP) stimuli designed for reactive brain-computer interfaces. Two studies examined more comfortable stimulation by reducing the amplitude depth of the stimuli and by using high-frequency stimuli. Data were recorded with a 32-channel Brain Products LiveAmp system at 500 Hz and organised in BIDS format.",
+  "methods_description": "EEG was recorded from 32 electrodes placed in an elastic cap according to the 10-20 system and connected to a LiveAmp amplifier (Brain Products). Ground was at Fpz and the reference at FCz. Impedances were kept below 20 kOhm. The signal was sampled at 500 Hz with a 0.1-250 Hz band-pass filter, and an event trigger was generated at the onset of each stimulus presentation.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "raw",
+  "authors": {
+    "Simon LADOUCE": {},
+    "Ludovic DARMET": {},
+    "Giuseppe Ferraro": {},
+    "Juan J.T. TRESOLS": {},
+    "Sébastien VELUT": {},
+    "Frédéric DEHAIS": {}
+  },
   "keywords": [
     {
       "term": "EEG"
@@ -20,10 +28,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "reactive BCI"
+      "term": "visual evoked potentials"
     },
     {
-      "term": "visual stimulation"
+      "term": "reactive BCI"
     },
     {
       "term": "amplitude depth"
@@ -64,13 +72,5 @@
     ".vmrk",
     ".yml"
   ],
-  "authors": {
-    "Simon LADOUCE": {},
-    "Ludovic DARMET": {},
-    "Giuseppe Ferraro": {},
-    "Juan J.T. TRESOLS": {},
-    "Sébastien VELUT": {},
-    "Frédéric DEHAIS": {}
-  },
-  "source_hash": "cf026f3f8eae2537183c8e176783258aab6f3238495c8c9ad069761e3ef68eb0"
+  "source_hash": "c6b38fb790cc5f1775e46bde24205fb89c60aab50ecc16de01e0405c9b7c06f2"
 }
