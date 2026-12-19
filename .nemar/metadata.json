@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Low amplitude depths and high frequencies SSVEp stimuli for reactive BCI",
-  "description": "This dataset contains EEG recordings from 12 participants exposed to steady-state visual evoked potential (SSVEP) stimuli designed for reactive brain-computer interfaces. Two studies examined more comfortable stimulation by reducing the amplitude depth of the stimuli and by using high-frequency stimuli. Data were recorded with a 32-channel Brain Products LiveAmp system at 500 Hz and organised in BIDS format.",
-  "methods_description": "EEG was recorded from 32 electrodes placed in an elastic cap according to the 10-20 system and connected to a LiveAmp amplifier (Brain Products). Ground was at Fpz and the reference at FCz. Impedances were kept below 20 kOhm. The signal was sampled at 500 Hz with a 0.1-250 Hz band-pass filter, and an event trigger was generated at the onset of each stimulus presentation.",
+  "description": "This dataset contains EEG recordings from 12 participants exposed to steady-state visual evoked potential (SSVEP) stimuli designed to be more comfortable for reactive brain-computer interfaces. Two studies explored reduced amplitude depth and the use of high-frequency stimuli. Data were recorded from 32 electrodes and converted to BIDS from the original Zenodo release.",
+  "methods_description": "EEG was recorded from 32 electrodes placed according to the 10-20 system using a Brain Products LiveAmp amplifier. The ground was at Fpz and the reference at FCz. Impedances were kept below 20 kOhm. The signal was sampled at 500 Hz with a 0.1-250 Hz band-pass filter, and event triggers were generated at the onset of each stimulus presentation.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "visual evoked potentials"
+      "term": "Evoked Potentials, Visual",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
     },
     {
       "term": "reactive BCI"
@@ -72,5 +75,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c6b38fb790cc5f1775e46bde24205fb89c60aab50ecc16de01e0405c9b7c06f2"
+  "source_hash": "3b0c6eb697008a45f29e2430accf29d33e3159329623ba38a3b8b2ae5657ded1"
 }
